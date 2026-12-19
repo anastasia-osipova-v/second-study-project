@@ -1,0 +1,298 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #111111;
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+.header {
+    width: 100%;
+    min-height: 85px;
+    padding: 20px 8%;
+    background-color: #1c1c1c;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.title_header h1 {
+    font-size: 32px;
+    color: #c49a6c;
+    letter-spacing: 2px;
+}
+
+.main_links ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.main_links a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 16px;
+    transition: color 0.3s;
+}
+
+.main_links a:hover {
+    color: #c49a6c;
+}
+
+main {
+    position: relative;
+    width: 100%;
+    min-height: 750px;
+    background-image: linear-gradient(
+        to right,
+        rgba(17, 17, 17, 0.9),
+        rgba(17, 17, 17, 0.2)
+    ), url("Doomsday-bg.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+main > img {
+    display: none;
+}
+
+.title_main {
+    position: absolute;
+    top: 20%;
+    left: 8%;
+}
+
+.title_main h2 {
+    font-size: 24px;
+    color: #c49a6c;
+    margin-bottom: 15px;
+    letter-spacing: 2px;
+}
+
+.title_main h1 {
+    font-size: 65px;
+    color: #ffffff;
+    max-width: 700px;
+    line-height: 1.2;
+    text-transform: uppercase;
+}
+
+.main_inf {
+    position: absolute;
+    top: 48%;
+    left: 8%;
+}
+
+.main_inf ul {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+
+.main_inf button {
+    padding: 15px 25px;
+    background-color: #c49a6c;
+    border: 2px solid #c49a6c;
+    border-radius: 5px;
+    color: #111111;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.main_inf button:hover {
+    background-color: transparent;
+    color: #ffffff;
+}
+
+.imgs {
+    position: absolute;
+    bottom: 35px;
+    left: 8%;
+    right: 8%;
+}
+
+.imgs ul {
+    display: flex;
+    justify-content: flex-start;
+    gap: 20px;
+    list-style: none;
+}
+
+.imgs li {
+    width: 180px;
+    height: 115px;
+    overflow: hidden;
+    border-radius: 8px;
+    border: 2px solid #c49a6c;
+    transition: transform 0.3s;
+}
+
+.imgs li:hover {
+    transform: translateY(-8px);
+}
+
+.imgs img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+footer {
+    padding: 60px 8%;
+    background-color: #1c1c1c;
+}
+
+.reviews_title {
+    margin-bottom: 35px;
+    text-align: center;
+}
+
+.reviews_title h2 {
+    font-size: 30px;
+    color: #c49a6c;
+}
+
+.reviews ul {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    list-style: none;
+}
+
+.reviews li {
+    padding: 25px;
+    background-color: #252525;
+    border-radius: 10px;
+    border: 1px solid #393939;
+    transition: transform 0.3s;
+}
+
+.reviews li:hover {
+    transform: translateY(-5px);
+}
+
+.reviews li p:first-child {
+    color: #a5a5a5;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.reviews b {
+    color: #c49a6c;
+}
+
+.reviews li p:last-child {
+    font-size: 16px;
+    color: #eeeeee;
+    line-height: 1.7;
+}
+
+@media (max-width: 900px) {
+    .title_main h1 {
+        font-size: 48px;
+    }
+
+    .imgs li {
+        width: 150px;
+        height: 100px;
+    }
+
+    .reviews ul {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .header {
+        flex-direction: column-reverse;
+        gap: 15px;
+        padding: 20px;
+    }
+
+    .title_header h1 {
+        font-size: 28px;
+    }
+
+    .main_links ul {
+        gap: 20px;
+    }
+
+    main {
+        min-height: 650px;
+        background-position: center;
+    }
+
+    .title_main {
+        top: 15%;
+        left: 6%;
+        right: 6%;
+    }
+
+    .title_main h2 {
+        font-size: 18px;
+    }
+
+    .title_main h1 {
+        font-size: 38px;
+    }
+
+    .main_inf {
+        top: 40%;
+        left: 6%;
+        right: 6%;
+    }
+
+    .main_inf ul {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .main_inf button {
+        padding: 12px 18px;
+        font-size: 13px;
+    }
+
+    .imgs {
+        left: 6%;
+        right: 6%;
+        bottom: 25px;
+    }
+
+    .imgs ul {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .imgs li {
+        width: 100%;
+        height: 100px;
+    }
+
+    footer {
+        padding: 40px 20px;
+    }
+
+    .reviews_title h2 {
+        font-size: 24px;
+    }
+
+    .reviews ul {
+        grid-template-columns: 1fr;
+    }
+
+    .reviews li {
+        padding: 20px;
+    }
+}
